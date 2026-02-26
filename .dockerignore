@@ -1,0 +1,71 @@
+# Git 相关
+.git
+.gitignore
+.github
+
+# Python 相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+*.egg
+
+# 测试和覆盖率
+tests/
+.coverage
+.pytest_cache/
+.nox/
+coverage.xml
+*sponge_log.xml
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 文档构建
+docs/_build/
+docs.metadata
+
+# 日志文件
+*.log
+pip-log.txt
+
+# 环境变量和配置文件（敏感信息）
+.env
+.env.local
+*.env
+
+# 示例和备份文件
+example_*.py
+*_backup.json
+application_default_credentials_backup.json
+
+# 报告文件
+reports/
+
+# 其他
+.python-version
+pylintrc
+pylintrc.test
+uv.lock
+noxfile.py
+
+# Docker 相关
+Dockerfile
+.dockerignore
+docker-compose.yml
+.docker/
